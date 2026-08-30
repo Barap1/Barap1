@@ -5,5 +5,5 @@
 </p>
 
 <p align="center">
-  Reach out: <a href="mailto:apatel3276@gatech.edu">apatel3276@gatech.edu</a>
+  Reach out @ <a href="mailto:apatel3276@gatech.edu">apatel3276@gatech.edu</a> !
 </p>
